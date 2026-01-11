@@ -1,0 +1,48 @@
+<html>
+<head>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<div id="outer">
+<div id="nav">
+<div id="links">
+<ul>
+<li><a href="index.html" target="-blank">Home</a></li>
+<li><a href="#">Support</a></li>
+<li><a href="#">about</a></li>
+<li><a href="#">blog</a></li>
+<li><a href="#">contact</a></li>
+
+</ul>
+</div>
+<div id="search">
+<input type="text" placeholder="search our site" style="width:250px;height:25px; padding:10px;"/>
+<img src="images/search-icon.svg" alt="invalid path" style="margin-left:-35px;">
+
+
+</div>
+</div>
+<div id="slider">
+<img src="images/sofa.png" alt="invalid path" height="300 px" width="1000px">
+</div>
+<div id="parent">
+<div id="left">
+<h1> Support</h1>
+</div>
+<div id="right"></div>
+</div>
+<div id="footer">
+<div id="c1">
+<div id="c1r1">
+<h1>Image Gallery</h1>
+</div>
+<div id="c1r2"></div>
+</div>
+<div id="c2"></div>
+<div id="c3"></div>
+
+</div>
+
+</div>
+</body>
+</html>
